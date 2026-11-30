@@ -2,7 +2,7 @@
 
 # 👋 Hi, I'm Bereket
 
-### Software Engineering Student • Front-End Focused • Building Scalable Web Apps
+### Software Engineering • Front-End Focused • Building Scalable Web Apps
 
 Building clean, performant, and user-focused digital experiences.
 
